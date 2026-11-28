@@ -1,0 +1,376 @@
+:root {
+  --color-bg: #f6f3ec;
+  --color-text: #141414;
+  --color-muted: #6b6b66;
+  --color-accent: #3760c9;
+
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+header {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  border-bottom: 1px solid var(--color-text);
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1;
+  margin: 0;
+}
+
+.site-name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  color: var(--color-accent);
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.stories-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  border-top: 2px solid var(--color-text);
+  padding-top: 1rem;
+}
+
+.card-category {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+}
+
+.card-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+.card-title a {
+  text-decoration: none;
+}
+
+.card-title a:hover {
+  color: var(--color-accent);
+}
+
+.card-excerpt {
+  margin: 0 0 0.75rem;
+}
+
+.card-date {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+.article-page {
+  max-width: 720px;
+}
+
+.article-title {
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.1;
+  margin: 0 0 1rem;
+}
+
+.article-excerpt {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  color: var(--color-muted);
+}
+
+.article-meta {
+  margin: 0 0 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-text);
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+.article-content p {
+  margin: 0 0 1.25rem;
+  font-size: 1.0625rem;
+}
+
+.article-content h2 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin: 2.5rem 0 1rem;
+}
+
+.article-content h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  line-height: 1.25;
+  margin: 2rem 0 0.75rem;
+}
+
+.article-content ul {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.article-content li {
+  margin-bottom: 0.5rem;
+  font-size: 1.0625rem;
+}
+
+.article-source {
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+.article-source a {
+  color: var(--color-accent);
+}
+
+.featured {
+  border-top: 4px solid var(--color-text);
+  padding: 1.5rem 0 2.5rem;
+}
+
+.featured-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.05;
+  margin: 0 0 1rem;
+}
+
+.featured-title a {
+  text-decoration: none;
+}
+
+.featured-title a:hover {
+  color: var(--color-accent);
+}
+
+.featured-excerpt {
+  max-width: 640px;
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  color: var(--color-muted);
+}
+
+.secondary {
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--color-text);
+}
+
+.secondary .card-title {
+  font-size: 1.75rem;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin: 2rem 0 1.5rem;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.nav a {
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--color-accent);
+}
+
+.card-category a {
+  text-decoration: none;
+}
+
+.card-category a:hover {
+  text-decoration: underline;
+}
+
+.page-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.1;
+  margin: 0 0 1.5rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.filter {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--color-text);
+  background: transparent;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filter:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.filter.active {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.empty {
+  color: var(--color-muted);
+}
+
+.search {
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--color-text);
+  background: transparent;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.search:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.related {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+  border-top: 1px solid var(--color-text);
+}
+
+.image-link {
+  display: block;
+  margin: 0.75rem 0 1rem;
+}
+
+.card-image,
+.featured-image,
+.article-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: #e4dfd2;
+}
+
+.featured-image {
+  aspect-ratio: 16 / 9;
+}
+
+.article-image {
+  aspect-ratio: 16 / 9;
+  margin-bottom: 0.5rem;
+}
+
+.image-credit {
+  margin: 0 0 2rem;
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+.article-content h2 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin: 2.5rem 0 1rem;
+}
+
+.article-content h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  line-height: 1.25;
+  margin: 2rem 0 0.75rem;
+}
+
+.article-content ul {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.article-content li {
+  margin-bottom: 0.5rem;
+  font-size: 1.0625rem;
+}
+
+.article-content a {
+  color: var(--color-accent);
+}
+
+.site-footer {
+  max-width: 1100px;
+  margin: 3rem auto 0;
+  padding: 1.5rem 1.25rem 2rem;
+  border-top: 1px solid var(--color-text);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  text-decoration: none;
+  font-weight: 600;
+}
