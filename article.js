@@ -10,6 +10,7 @@ const relatedContainer = document.getElementById("related");
 
 if (article) {
   document.title = article.title + " — Good News";
+    document.getElementById("meta-description").setAttribute("content", article.excerpt);
 
     container.innerHTML = `
     <p class="card-category">${createCategoryLinks(article)}</p>
